@@ -30,6 +30,8 @@ Platform status: Legit is tested on macOS (Apple silicon). Windows and Linux are
 
 ## Fully local
 
-Legit runs on your computer. It does not upload your code or telemetry to the authors or to any server they run. Code leaves your computer only when you push to a remote you configured. Read [Security](Security) for the full list of network connections.
+Legit runs entirely on your computer. There is no Legit server anywhere: no host, no backend, no cloud service run by the authors. Legit does not collect, copy, or report your repositories, your code, or your usage, and it does not send anything to the authors. A repository you clone with Legit stays on your disk.
+
+Git itself still talks to the remote you choose when you clone, fetch, pull, or push. That is standard git behavior, and it only reaches the address you configured. Read [Security](Security) for the full list of network connections.
 
 > **Note:** If you clone this repository and run a modified version or host it on a server of your own, you are solely responsible for that version. The authors of Legit are not responsible for it. See [Security](Security#forks-clones-and-modified-builds).

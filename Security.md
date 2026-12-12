@@ -4,7 +4,7 @@ Legit can run `git` in your repositories, so treat it like a terminal.
 
 ## Legit is local by design
 
-Legit is built to run on **one computer, for the people who use that computer**. Your code is not uploaded to Legit's authors or to any server run by them. Legit has no telemetry, no analytics, and no cloud backend.
+Legit is built to run on **one computer, for the people who use that computer**. There is **no Legit server**: no host, no backend, and no cloud service run by the authors. Legit does not collect, copy, or report your repositories or your usage, and it has no telemetry or analytics. A repository cloned with Legit stays on your disk.
 
 Network traffic is limited to these cases:
 
@@ -18,7 +18,7 @@ Network traffic is limited to these cases:
 
 Everything else stays on your computer. Commit history, diffs, stashes, workspace paths, and the AI session index are stored locally. Legit does not send them anywhere.
 
-Once you push code to a remote, that code is on that remote. That is the purpose of push, and it is controlled by you.
+Clone, fetch, pull, and push are ordinary git traffic between your computer and the remote you chose. Legit itself does not copy that code anywhere else. Once you push code to a remote, it is on that remote. That is the purpose of push, and you control it.
 
 ## Limits of this model
 
