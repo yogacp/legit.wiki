@@ -27,3 +27,9 @@ This wiki is the user guide. For the full feature list and configuration variabl
 | Docker | Running as a container | Docker, Git, `~/.gitconfig` |
 
 Platform status: Legit is tested on macOS (Apple silicon). Windows and Linux are not verified yet. If you find a bug, please open an [issue](https://github.com/yogacp/legit/issues).
+
+## Fully local
+
+Legit runs on your computer. It does not upload your code or telemetry to the authors or to any server they run. Code leaves your computer only when you push to a remote you configured. Read [Security](Security) for the full list of network connections.
+
+> **Note:** If you clone this repository and run a modified version or host it on a server of your own, you are solely responsible for that version. The authors of Legit are not responsible for it. See [Security](Security#forks-clones-and-modified-builds).
